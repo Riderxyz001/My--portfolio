@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ajay Yadav — Portfolio</title>
+  <meta name="description"
+    content="Ajay Yadav — MCA student at LPU. Portfolio showcasing projects, skills and contact.">
+  <meta name="theme-color" content="#0ea5e9">
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    integrity="sha512-p9f+6bR0bF3k2bG1KQ6Qv8x6vZgk0G6Zz3y2KcQ9m6qE8F3B3ZV4l6JfY8Jq3Tqv5X1q6Xz1b8m9Q8m8aAqWg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="ajay.css">
+
+</head>
+
+<body>
+  <div class="container">
+
+    <!-- Header -->
+    <header>
+      <div class="brand reveal-right" role="img" aria-label="Ajay Yadav">
+
+        <div class="avatar">
+          <img src="ajay.jpg" alt="Ajay Yadav">
+        </div>
+        <div class="brand-info">
+          <div class="name">Ajay Yadav</div>
+          <div class="tag">MCA Student</div>
+        </div>
+      </div>
+
+      <nav class="nav" role="navigation" aria-label="Main navigation">
+        <a href="#about"><i class="fas fa-user" aria-hidden="true"></i><span id="items">About</span></a>
+        <a href="#projects"><i class="fas fa-folder-open" aria-hidden="true"></i><span>Projects</span></a>
+        <a href="#skills"><i class="fas fa-layer-group" aria-hidden="true"></i><span>Skills</span></a>
+        <a href="#achievements"><i class="fas fa-trophy"></i><span>Achievements</span></a>
+
+        <a href="#contact"><i class="fas fa-envelope" aria-hidden="true"></i><span>Contact</span></a>
+      </nav>
+
+      <div style="margin-top:auto;display:flex;flex-direction:column;gap:8px;width:100%;align-items:center">
+        <a class="outline" href="https://www.linkedin.com/in/ajay-yadav-04997a324" target="_blank" rel="noopener">
+          <i class="fab fa-linkedin" aria-hidden="true"></i><span style="margin-left:8px">  </span>
+        </a>
+        <div class="muted" style="font-size:12px;margin-top:6px">© Ajay</div>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="about">
+      <div class="hero-card" aria-labelledby="intro-heading">
+        <!-- parallax layer for subtle moving gradient -->
+        <div class="parallax-layer" aria-hidden="true"></div>
+        <div class="eyebrow headding">MCA · Lovely Professional University</div>
+        <h1 id="intro-heading" class="float-soft reveal-up">Hello I'm <span>Ajay Yadav</span></h1>
+
+        <p class="lead" id="typedLead">I'm gaining experience in Java Backend Development & DSA — Spring Boot,
+          Microservices, and Full Stack Development with React.</p>
+
+        <div class="profile-meta">
+          <div class="chip">MCA </div>
+          <div class="chip">BCA Graduate (2022-2025)</div>
+          <div class="chip">I am passionate about learning the modern technologies</div>
+        </div>
+
+        <div class="actions" style="margin-top:18px">
+          <button class="btn" id="seeProjectsBtn">See projects</button>
+          <button class="btn alt" id="contactBtn">Contact me</button>
+        </div>
+
+        <div class="divider"></div>
+
+        <div style="display:flex;gap:12px;align-items:center;margin-top:12px">
+          <div style="font-size:13px;color:var(--muted)">Quick links:</div>
+          <a href="mailto:ajay77bhai77@gmail.com" class="outline line" style="font-size:13px;padding:8px 12px">Email</a>
+          <a href="tel:+916263860659" class="outline line" style="font-size:13px;padding:8px 12px">Call</a>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- About: detailed text from screenshots -->
+    <section id="about-details" style="margin-top:22px">
+      <div class="card reveal-left" style="padding:18px;border-radius:12px;box-shadow:0 10px 24px rgba(2,6,23,0.04)">
+
+        <h4 style="margin-top:0">About</h4>
+        <p style="color:var(--muted);margin-top:8px;white-space:pre-line;">
+          “I’m a Java backend developer passionate about building scalable enterprise applications. I focus on clean
+          code, Spring Boot development, and strong backend architecture while continuously improving through DSA and
+          real project experience.”
+          My experience includes:
+
+          FRONTEND TECHNOLOGIES:
+          • React.js, HTML5, CSS3, JavaScript
+          • Responsive Design & UI Libraries
+          • REST API Integration
+
+          BACKEND TECHNOLOGIES:
+          • Java Spring Boot, Spring Data JPA, Spring Security
+          • RESTful API Design & Development
+          • Database Design with MySQL
+          • Unit Testing & Integration Testing
+          • Microservices Architecture
+
+          CORE STRENGTHS:
+          • Data Structures & Algorithms
+          • Object-Oriented Design
+          • Clean & efficient Code
+
+          Aspiring for a challenging role in Software Development to leverage my Java backend expertise and
+          problem-solving skills.
+        </p>
+      </div>
+    </section>
+
+
+    <!-- Learning Skills -->
+    <section id="skills" aria-labelledby="skills-title" style="margin-top:40px">
+      <div class="section-title">
+        <h2 id="skills-title">Learning Skills</h2>
+        <p>Technologies and topics I'm actively learning and applying.</p>
+      </div>
+
+      <div class="card-grid">
+        <!-- Frontend Development -->
+        <div class="skills-card reveal-up" data-skill="frontend">
+          <div class="skills-card reveal-up" data-skill="backend">
+            <div class="skills-card reveal-up" data-skill="dsa">
+
+              <h3 class="skills-heading">Frontend Development</h3>
+
+              <div class="skills-content">
+                <div class="skills-group">
+                  <div class="skills-group-title">Core & Framework</div>
+                  <div class="skills-list" style="grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));">
+                    <div class="skill sk">HTML5/CSS3</div>
+                    <div class="skill sk" >JavaScript</div>
+                    <div class="skill sk" >React.js</div>
+                    <div class="skill sk" >Bootstrap</div>
+                  </div>
+                </div>
+
+                <div class="skills-group">
+                  <div class="skills-group-title">Expertise Areas</div>
+                  <div class="skills-list">
+                    <div class="skill sk">React JS</div>
+                    <div class="skill sk">Tailwind CSS</div>
+                    <div class="skill sk">Responsive Design</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Backend Development -->
+            <div class="skills-card" data-skill="backend">
+              <h3 class="skills-heading">Backend Development</h3>
+
+              <div class="skills-group">
+                <div class="skills-group-title">Core Technologies</div>
+                <div class="skills-list">
+                  <div class="skill sk">Java</div>
+                  <div class="skill sk">Spring Boot</div>
+                  <div class="skill sk">MySQL</div>
+                </div>
+              </div>
+
+              <div class="skills-group">
+                <div class="skills-group-title">Architecture & Design</div>
+                <ul style="color:var(--muted);margin:8px 0 0 18px">
+                  <li>Layered Architecture (Controller → Service → Repository)</li>
+                  <li>REST API Design & Development</li>
+                  <li>Database Design & ORM Integration</li>
+                  <li>JWT Authentication & Authorization</li>
+                  <li>Unit & Integration Testing (JUnit, Mockito)</li>
+                </ul>
+              </div>
+
+              <div class="skills-group">
+                <div class="skills-group-title">Infrastructure & Tools</div>
+                <div class="skills-list">
+                  <div class="skill sk">Maven</div>
+                  <div class="skill sk">Docker</div>
+                  <div class="skill sk">Git</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- DSA -->
+            <div class="skills-card" data-skill="dsa">
+              <h3 class="skills-heading">Data Structures & Algorithms</h3>
+
+              <div class="skills-group">
+                <div class="skills-group-title">Core Concepts</div>
+                <div class="skills-list">
+                  <div class="skill sk">Arrays</div>
+                  <div class="skill sk">LinkedList</div>
+                  <div class="skill sk">Trees</div>
+                  <div class="skill sk">Graphs</div>
+                  <div class="skill sk"> Stacks & Queues </div>
+                </div>
+              </div>
+
+              <div class="skills-group">
+                <div class="skills-group-title">Problem Solving</div>
+                <ul style="color:var(--muted);margin:8px 0 0 18px">
+                  <li>Algorithm Analysis & Design</li>
+                  <li>Time & Space Complexity</li>
+                  <li>Optimization Techniques</li>
+                  <li>Competitive Programming</li>
+                </ul>
+              </div>
+            </div>
+            <section id="soft-skills" style="
+    padding:25px 20px;
+    text-align:center;
+    /* background:#11151F; */
+">
+              <h3 style="
+        text-align: left;
+        font-size:1.8em;
+        margin-bottom:10px;
+        color:#DEE5EB;
+    ">Soft Skills</h3>
+
+              <ul style="
+
+        list-style:none;
+        padding:0;
+        text-align: left;
+        margin:0 auto;
+        font-size:18px;
+        line-height:1.8;
+        max-width:250px;
+        margin-left: 10px;
+        color:#939DA8;
+    ">
+                <li>• Time Management</li>
+                <li>• Teamwork</li>
+                <li>• Problem Solving</li>
+              </ul>
+            </section>
+          </div>
+
+
+          <!-- Projects -->
+          <section id="projects" aria-labelledby="projects-title">
+            <div class="section-title">
+              <h2 id="projects-title">Projects</h2>
+              <p>Selected practical projects — demos, repo links and highlights.</p>
+            </div>
+
+            <div class="projects">
+              <article class="project reveal-up" aria-labelledby="proj-iot">
+                <h3 id="proj-iot">IoT Digital Clock</h3>
+                <p class="muted">Advanced IoT-enabled digital clock with remote configuration, real-time temperature
+                  monitoring, and web-based control. Built on ESP32 with sensor integration and a web dashboard.</p>
+
+                <div class="project-meta">
+                  <span>Technologies: ESP32, DHT11, HTML/CSS/JS, Arduino IDE</span>
+                  <span>Role: Lead Developer & Hardware Designer</span>
+                </div>
+
+                <div class="features">
+                  <strong>Key Features</strong>
+                  <ul style="margin-top:8px;color:var(--muted)">
+                    <li>Real-time temperature & humidity monitoring (DHT11 sensor)</li>
+                    <li>Web-based control panel for display & LED modes</li>
+                    <li>Automatic time sync via NTP</li>
+                    <li>OTA updates & configurable display animations</li>
+                  </ul>
+                </div>
+
+                <div class="actions">
+                  <a class="btn b"
+                    href="https://drive.google.com/file/d/1tyuFlKw1BmXEJMUzmPWHQ3Dd9zorF4Zu/view?usp=drive_link"
+                    target="_blank" rel="noopener">View File</a>
+                </div>
+              </article>
+
+            </div>
+          </section>
+
+
+
+          <!--Achievements-->
+          <!-- Achievements & Certificates -->
+          <section id="achievements" style="margin-top:40px">
+            <div class="section-title">
+              <h2>Achievements & Certificates</h2>
+              <p>Workshops, technical certifications and hands-on learning engagements.</p>
+            </div>
+          </section>
+
+          <div class="projects">
+
+            <!-- Certificate 1 -->
+            <article class="project">
+              <h3>Workshop on Robotics and IoT</h3>
+              <p class="muted">
+                Hands-on learning workshop covering IoT fundamentals, robotics hardware, sensor integration, and
+                automation use cases.
+              </p>
+
+              <div class="project-meta">
+                <span>Organization: E Raghvendra Rao PG Science College, Bilaspur (C.G.)</span> <br>
+                <span>Format: Practical Workshop</span>
+              </div>
+
+              <div class="actions" style="margin-top:14px">
+                <a class="btn"
+                  href="https://drive.google.com/file/d/1BiPH-YIJAYN3psTynm5-KtvA-m0QpAxO/view?usp=drive_link"
+                  target="_blank" rel="noopener">
+                  View Certificate
+                </a>
+              </div>
+            </article>
+
+            <!-- Certificate 2 -->
+            <article class="project">
+              <h3>DSA with Java Certification</h3>
+              <p class="muted">
+                Completed structured training on Data Structures & Algorithms with an accelerated Java-based problem
+                solving program.
+              </p>
+
+              <div class="project-meta">
+                <span>Track: DSA + Java Programming</span> <br>
+                <span>Focus: Advanced Data Structures & Algorithms, Time/Space Complexity, Optimization, Competitive
+                  Coding</span>
+              </div>
+
+              <div class="actions" style="margin-top:14px">
+                <a class="btn"
+                  href="https://drive.google.com/file/d/1vJoUsbz4ho52EOCvjFn8kxD5p494wNJj/view?usp=drive_link"
+                  target="_blank" rel="noopener">
+                  View Certificate
+                </a>
+              </div>
+            </article>
+
+            <!-- Certificate 3 -->
+            <article class="project">
+              <h3>Workshop on Drone Technology</h3>
+              <p class="muted">
+                Practical workshop covering drone assembly, flight training, payload management, and remote-controlled
+                operations.
+              </p>
+
+              <div class="project-meta">
+                <span>Location: ABVV University</span>
+                <span>Hands-on Session with Drones</span>
+              </div>
+
+              <div class="actions" style="margin-top:14px">
+                <a class="btn"
+                  href="https://drive.google.com/file/d/1aRmc84Z-VzpLSVcsfXGdmseFEeThbE-F/view?usp=drive_link"
+                  target="_blank" rel="noopener">
+                  View Certificate
+                </a>
+              </div>
+            </article>
+
+          </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" style="margin-top:28px">
+      <div class="section-title">
+        <h2>Get in touch</h2>
+        <p>Send a message or download my CV — I’ll respond quickly.</p>
+      </div>
+
+      <div style="display:grid;grid-template-columns:1fr 340px;gap:18px;align-items:start">
+        <div class="form-card reveal-left">
+
+          <form class="contact-form" onsubmit="handleContact(event)" aria-label="Contact form">
+            <input id="name" placeholder="Your name" required aria-label="Your name">
+            <input id="email" type="email" placeholder="Your email" required aria-label="Your email">
+            <input id="subject" placeholder="Subject" required aria-label="Subject">
+            <textarea id="message" placeholder="Message" required aria-label="Message"></textarea>
+
+            <div style="display:flex;gap:12px;align-items:center">
+              <button class="btn" type="submit">Send message</button>
+              <a href="https://drive.google.com/uc?export=download&id=1U4q4XjS15QWcj_FLMs2I-TZFT643PKCi" class="outline"
+                style="padding: 8px 18px; text-decoration: none; display: inline-block;" target="_blank"
+                rel="noopener">Download CV</a>
+
+              <div id="formStatus" style="margin-left:auto;color:var(--muted);font-size:13px" aria-live="polite"></div>
+            </div>
+          </form>
+        </div>
+
+        <aside class="contact-card quick-contact">
+          <h4 style="margin:0">Quick contact</h4>
+          <div style="margin-top:8px;color:var(--muted)">Email: <a
+              href="mailto:ajay77bhai77@gmail.com">ajay77bhai77@gmail.com</a></div>
+          <div style="margin-top:6px;color:var(--muted)">Phone: <a href="tel:+916263860659">+91 62638 60659</a></div>
+          <div style="margin-top:6px;color:var(--muted)">LinkedIn: <a
+              href="https://www.linkedin.com/in/ajay-yadav-04997a324" target="_blank" rel="noopener">Ajay-Yadav</a>
+          </div>
+          <div style="margin-top:6px;color:var(--muted)">
+            GitHub: <a href="https://github.com/Riderxyz001" target="_blank" rel="noopener">Riderxyz001</a>
+          </div>
+
+          <div class="divider"></div>
+          <div style="font-size:13px;color:var(--muted)">Available for internships, practical training, and
+            collaboration on software projects.</div>
+
+          <div style="margin-top:12px;display:flex;gap:8px">
+            <a class="outline line" href="mailto:ajay77bhai77@gmail.com">Email</a>
+            <a class="outline line" href="tel:+916263860659">Call</a>
+          </div>
+
+        </aside>
+      </div>
+    </section>
+
+    <footer class="reveal-up">
+
+      © Ajay Yadav • MCA STUDENT at LPU • Email: ajay77bhai77@gmail.com
+    </footer>
+  </div>
+
+  <button id="themeToggle" class="theme-toggle" aria-label="Toggle light / dark theme" title="Toggle theme">
+    <!-- sun & moon combined icon — fill controlled by CSS color -->
+    <svg id="themeIcon" width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
+      aria-hidden="true">
+      <path id="sun"
+        d="M12 3v2M12 19v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M1 12h2M21 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4"
+        stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+      <circle id="core" cx="12" cy="12" r="4" fill="currentColor" />
+    </svg>
+  </button>
+
+  <script src="ajay.js"></script>
+</body>
+
+</html>
